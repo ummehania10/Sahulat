@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+      <!-- header  -->
+
+<header>
+    <nav class="navbar">
+        
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <div class="logo-icon">
+                <span class="green-circle"></span>
+                <span class="blue-circle"></span>
+            </div>
+
+            <span>Sahulat</span>
+        </a>
+
+        <!-- Navigation Links -->
+          <input type="checkbox" name="checkbox" id="menu">
+        <label for="menu" class="menutoggle">☰</label>
+
+        <div class="nav-links">
+            <a href="../index.html" class="active">Home</a>
+            <a href="providers.html" class="active">Services</a>
+            <a href="pages/booking.html" class="active">Bookings</a>
+            <a href="#" class="active">Login</a>
+        </div>
+
+    </nav>
+</header>
+
+
+<main class="booking-page">
+
+    <div class="booking-box">
+        <h1>Book a Service</h1>
+        <p>Fill in your details to request a service.</p>
+
+        <form>
+
+            <label for="service">Select Service</label>
+            <select id="service" required>
+                <option value="">Choose service</option>
+                <option>AC Repair</option>
+                <option>Electrician</option>
+                <option>Plumber</option>
+                <option>Deep Cleaning</option>
+                <option>Carpenter</option>
+                <option>Pest Control</option>
+            </select>
+
+            <label for="provider">Select Provider</label>
+            <select id="provider" required>
+                <option value="">Choose provider</option>
+                <option>Mahnoor Javed</option>
+            </select>
+
+            <label for="area">Your Area</label>
+            <input type="text" id="area" placeholder="Enter your area" required>
+
+            <label for="date">Booking Date</label>
+            <input type="date" id="date" required>
+
+            <label for="time">Preferred Time</label>
+            <select id="time" required>
+                <option value="">Choose time</option>
+                <option>09:00 AM</option>
+                <option>11:00 AM</option>
+                <option>01:00 PM</option>
+                <option>03:00 PM</option>
+                <option>05:00 PM</option>
+                <option>07:00 PM</option>
+            </select>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+            <button type="submit">Confirm Booking</button>
+
+        </form>
+    </div>
+
+</main>
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <a href="index.html" class="footer-logo">Sahulat</a>
+            <p>
+                Making everyday services easier.
+                Find reliable professionals for your home
+                and daily needs.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="../index.html">Home</a>
+            <a href="providers.html">Services</a>
+            <a href="booking.html">Bookings</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Our Services</h3>
+            <a href="pages/providers.html">Home Services</a>
+            <a href="pages/providers.html">Health</a>
+            <a href="pages/providers.html">Bills & Top-ups</a>
+            <a href="pages/providers.html">Education</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Sahulat. All rights reserved.</p>
+    </div>
+</footer>
+
+ 
+</body>
+</html>
